@@ -26,7 +26,7 @@ This project sorts NASA technical reports into six rocket engineering areas by r
 | Launch Vehicles | 1,307 |
 | **Total** | **14,706** |
 
-![Number of reports in each engineering area](figure1.png)
+![Number of reports in each engineering area](figure%201.png)
 
 **Source:** NASA STI Compliance and Distribution Services, through the [NASA Technical Reports Server (NTRS)](https://ntrs.nasa.gov) API. Each record keeps the rights stated on its NTRS page.
 
@@ -40,7 +40,7 @@ These come from exploring the data, before any model was trained.
 
 ## Method
 
-![Project pipeline](figure2.png)
+![Project pipeline](figure%202.png)
 
 | Step | Approach |
 |---|---|
@@ -52,7 +52,7 @@ These come from exploring the data, before any model was trained.
 | Test 1 | Remove programme names, with random word removal as a control |
 | Test 2 | Train on reports up to 2003, then test on reports from 2004 |
 
-![DistilBERT model architecture](figure3.png)
+![DistilBERT model architecture](figure%203.png)
 
 ## Files
 
@@ -60,9 +60,9 @@ These come from exploring the data, before any model was trained.
 |---|---|
 | `NASA_Rocket_Reports_Milestone1.ipynb` | All code, explanations and results so far |
 | `ntrs_raw.csv` | Report records collected from NASA |
-| `figure1.png` | Number of reports in each area |
-| `figure2.png` | Project pipeline |
-| `figure3.png` | DistilBERT model architecture |
+| `figure 1.png` | Number of reports in each area |
+| `figure 2.png` | Project pipeline |
+| `figure 3.png` | DistilBERT model architecture |
 | `wordclouds.png` | Most frequent words in each area |
 
 The training, validation and test files are not stored here because the notebook creates them.
